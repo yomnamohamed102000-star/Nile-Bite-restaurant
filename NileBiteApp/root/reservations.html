@@ -1,0 +1,111 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nile Bite Restaurant | Reservations &amp; Inquiries</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+<body>
+
+    <!-- Header & Consistent Navigation Bar -->
+    <div id="header">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">Nile Bite Restaurant</a>
+            <button type="button" id="menu-toggle-btn" class="menu-toggle-btn">Menu</button>
+            <div id="main-nav">
+                <ul id="main-nav-list" class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="reservations.html" class="active-link">Reservations</a></li>
+                    <li><a href="about.html">About &amp; Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div id="main-content" class="container">
+        <h1>Table Reservation &amp; Order Inquiry</h1>
+        <p>Submit your table booking or takeaway order inquiry below and our staff will confirm by phone.</p>
+
+        <div class="section box-panel">
+            <form id="reservation-form" action="/api/reservations" method="post">
+                <div class="form-group">
+                    <label for="res-name">Full Name *</label>
+                    <input type="text" id="res-name" name="customerName" />
+                    <p id="err-res-name" class="field-error hidden"></p>
+                </div>
+
+                <div class="form-group">
+                    <label for="res-phone">Egyptian Mobile Number (11 digits, e.g., 01012345678) *</label>
+                    <input type="text" id="res-phone" name="phone" />
+                    <p id="err-res-phone" class="field-error hidden"></p>
+                </div>
+
+                <div class="form-group">
+                    <label for="res-type">Inquiry Type</label>
+                    <select id="res-type" name="inquiryType">
+                        <option value="Table Reservation">Table Reservation (Dine-In)</option>
+                        <option value="Takeaway Order Inquiry">Takeaway Order Inquiry</option>
+                        <option value="Group / Family Event">Group / Family Event</option>
+                    </select>
+                    <p id="err-res-type" class="field-error hidden"></p>
+                </div>
+
+                <div class="form-group">
+                    <label for="res-branch">Select Branch</label>
+                    <select id="res-branch" name="branchName">
+                        <option value="Nasr City Branch">Nasr City Branch</option>
+                        <option value="Maadi Branch">Maadi Branch</option>
+                    </select>
+                    <p id="err-res-branch" class="field-error hidden"></p>
+                </div>
+
+                <div class="form-group">
+                    <label for="res-date">Preferred Date (YYYY-MM-DD) *</label>
+                    <input type="text" id="res-date" name="preferredDate" />
+                    <p id="err-res-date" class="field-error hidden"></p>
+                </div>
+
+                <div class="form-group">
+                    <label for="res-guests">Number of Guests (1&#8211;25)</label>
+                    <input type="text" id="res-guests" name="guests" value="2" />
+                    <p id="err-res-guests" class="field-error hidden"></p>
+                </div>
+
+                <div class="form-group">
+                    <label for="res-notes">Special Notes or Promo Code (Optional, max 500 chars)</label>
+                    <textarea id="res-notes" name="notes" rows="3" cols="40"></textarea>
+                    <p id="err-res-notes" class="field-error hidden"></p>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" id="res-submit-btn" class="btn">Submit Inquiry</button>
+                </div>
+                <p class="form-note">* Required fields. No online payment is collected; our team will confirm by phone.</p>
+            </form>
+
+            <!-- Dynamic Error & Confirmation Output -->
+            <div id="booking-error" class="error-box hidden"></div>
+            <div id="booking-confirmation" class="success-box hidden"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div id="footer">
+        <div class="footer-links">
+            <a href="index.html">Home</a> |
+            <a href="menu.html">Menu</a> |
+            <a href="offers.html">Offers</a> |
+            <a href="reservations.html">Reservations</a> |
+            <a href="about.html">About &amp; Contact</a>
+        </div>
+        <p>&#169; 2026 Nile Bite Restaurant Egypt. All Rights Reserved.</p>
+    </div>
+
+    <script type="text/javascript" src="js/script.js"></script>
+</body>
+</html>

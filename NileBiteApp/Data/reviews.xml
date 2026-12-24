@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<reviews>
+    <review id="1">
+        <quote>Best mixed grill platter in Cairo! Generous portions and very fast service.</quote>
+        <author>Ahmed Hassan</author>
+        <location>Nasr City</location>
+    </review>
+    <review id="2">
+        <quote>Their online menu made it so easy for our family to plan dinner before visiting.</quote>
+        <author>Sara Mahmoud</author>
+        <location>Maadi</location>
+    </review>
+    <review id="3">
+        <quote>Affordable student meals and fresh ingredients every single time.</quote>
+        <author>Omar Youssef</author>
+        <location>Heliopolis</location>
+    </review>
+</reviews>

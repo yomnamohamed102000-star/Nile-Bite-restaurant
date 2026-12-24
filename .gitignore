@@ -1,0 +1,17 @@
+# Visual Studio & VS Code temporary folders
+.vs/
+.vscode/
+*.user
+*.suo
+
+# .NET build artifacts
+bin/
+obj/
+publish/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
